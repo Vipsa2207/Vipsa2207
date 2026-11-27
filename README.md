@@ -69,10 +69,10 @@ Eight projects from my Labmentix internship, using Python, SQL, Streamlit and Po
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
 ![PyDeck](https://img.shields.io/badge/PyDeck-maps-555555)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 
 **Learning**
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-pivot%20tables-217346)
 
 ---
